@@ -1,0 +1,56 @@
+{
+  "mfds_workbook": {
+    "path": "식중독_원본현황.xlsx",
+    "sha256": "1696ceb3b195333b49ebd50a753b81fef0059104a53718986bf52ca28542192c",
+    "pathogen_row_excel": 3820
+  },
+  "kma_daily": {
+    "path": "기상데이터_전처리.csv (pre-processed daily station file derived from KMA observations; not distributed)",
+    "sha256": "ac8a067dcb72fc102c1306f0a80f405e2bbb471141e6646153fffe282094b656",
+    "rows": 770695,
+    "blank_daily_precipitation": 482657,
+    "blank_fraction": 0.6262620102634635,
+    "nonreporting_station_years": [
+      [
+        99,
+        2001
+      ],
+      [
+        175,
+        2001
+      ],
+      [
+        251,
+        2007
+      ],
+      [
+        252,
+        2007
+      ],
+      [
+        266,
+        2010
+      ]
+    ],
+    "exclusion_threshold_sensitivity": {
+      "threshold_90": {
+        "station_years_excluded": 5,
+        "max_abs_weekly_diff_vs_95": 0.0
+      },
+      "threshold_99": {
+        "station_years_excluded": 4,
+        "max_abs_weekly_diff_vs_95": 0.30762332905189993
+      },
+      "no_exclusion": {
+        "max_abs_weekly_diff_vs_95": 0.30762332905189993
+      }
+    }
+  },
+  "totals": {
+    "national_2005_2024_w1_53": 27458,
+    "week53_2005_2024": 72,
+    "regional_2005_2024": 26621
+  },
+  "week_rule": "MFDS week dates unverified (week 53 present in 2016/2019/2020/2022/2024 excludes ISO numbering only); consecutive 7-day blocks from 1 January adopted as an alignment assumption, matching the KMA/PM10 weekly grouping; week 53 folded into week 52",
+  "high_missingness_rule_note": "nonreporting_station_years lists station-years with >=95% blank daily precipitation excluded under an exploratory rule; this is not a verified classification of station operation"
+}

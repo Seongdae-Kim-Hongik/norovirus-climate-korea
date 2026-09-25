@@ -1,0 +1,397 @@
+[
+ {
+  "path": "README.md",
+  "bytes": 2935,
+  "sha256": "5843d70da6b09beef5bafe93acf6149f2d0070d958b6d97ffe1fac41c7d52f90"
+ },
+ {
+  "path": "code/00_final_input.py",
+  "bytes": 7600,
+  "sha256": "c85cd4d138176d5f8adba25931e6ccb65fe0a8629d5f06e74bb7966d36a7be45"
+ },
+ {
+  "path": "code/01_baseline.R",
+  "bytes": 3871,
+  "sha256": "21de44c18091f2f36ab771f250702acdb1e14d44b4f999b674196bd28ad31fed"
+ },
+ {
+  "path": "code/02_revision_analysis.R",
+  "bytes": 9461,
+  "sha256": "90a158804d634c3e2bf462626b40b24dbb7086fa52acd4b431cb0549df4e2cc3"
+ },
+ {
+  "path": "code/03_source_audit.py",
+  "bytes": 3442,
+  "sha256": "58a6de94ec72b5cac7d336e4e3de2cdf169c78f56459688ad6a5d13051234ad6"
+ },
+ {
+  "path": "code/04_seasonal_replacement.R",
+  "bytes": 3695,
+  "sha256": "3297d05dfc97a0daaf6bd764ab3a7fd5bc4e078055be250a41a14a05cfdfb76e"
+ },
+ {
+  "path": "code/05_original_xlsx_audit.py",
+  "bytes": 1739,
+  "sha256": "3f922cb97bc9082782ed74e1359e0a9129a2b59a88386b52f1a0979ccab0b7a2"
+ },
+ {
+  "path": "code/06_missing_case_trace.py",
+  "bytes": 1871,
+  "sha256": "1d986a0fd16eae85dc9df948a6077edbab48ed36ee2713f15385dd1996c36552"
+ },
+ {
+  "path": "code/07_remaining_review_analyses.R",
+  "bytes": 3064,
+  "sha256": "4f9b4e9da97b4fd518bd8ba3381473e0fa4586eaa8c1f7b6137fdcd1e8d82444"
+ },
+ {
+  "path": "code/08_professor_replacement_interpretations.R",
+  "bytes": 4833,
+  "sha256": "4bfe2eb09b9aa2742efcb35985f3ce2a05f478cc7874ae6657360a9731ae266b"
+ },
+ {
+  "path": "code/09_definition_sensitivity.R",
+  "bytes": 4007,
+  "sha256": "031b200ca31bc078084eacb42e5ab28b2986170402c0c88da9ab9964ffbd3fc8"
+ },
+ {
+  "path": "code/10_adjustment_path.R",
+  "bytes": 1674,
+  "sha256": "0127ab13ff01a3a346f6b274f60413cfbf7b82290370c7309c5ac674e6c3378c"
+ },
+ {
+  "path": "code/figures_scirep.R",
+  "bytes": 3503,
+  "sha256": "e82bba4065f274257983e9d606ee6021bafe2ba96bf75472a52b93a281e77af9"
+ },
+ {
+  "path": "data/NORO_GAM_v21_Raw_260520_2356.xlsx",
+  "bytes": 771235,
+  "sha256": "fa0da82af6e28b16505e2ea276a710f90d5acf6ed9c0bd03a83d56b666d54a3d"
+ },
+ {
+  "path": "data/final_input_panel.csv",
+  "bytes": 69164,
+  "sha256": "721281dac3b3d5b5b42036a69d151a7bcbe06b138feeed02b30273378e4c2722"
+ },
+ {
+  "path": "data/final_input_provenance.json",
+  "bytes": 1743,
+  "sha256": "fccd8a3f4473162cb7714891565fe7a910f267241c0a38782bef9a584b5ad51d"
+ },
+ {
+  "path": "data/식중독_원본현황.xlsx",
+  "bytes": 885712,
+  "sha256": "1696ceb3b195333b49ebd50a753b81fef0059104a53718986bf52ca28542192c"
+ },
+ {
+  "path": "figures/Figure_1.png",
+  "bytes": 462006,
+  "sha256": "c74462991aacaed63ffc4556c83233ccae554dfb84f054027518ef9cf47b6283"
+ },
+ {
+  "path": "figures/Figure_2.png",
+  "bytes": 154601,
+  "sha256": "b3a1cd2ba44d0d50f90f63d066ce0fa8436466d82a5ec1acc4995f6027b8a62e"
+ },
+ {
+  "path": "results/00_final_input.log",
+  "bytes": 1562,
+  "sha256": "acbd927fa220b7660a208dead5339fbeb376abb3b939f31b603ab034d6bd74ae"
+ },
+ {
+  "path": "results/01_baseline.log",
+  "bytes": 1284,
+  "sha256": "866e8923fea734c251dc56214bc1fc914cd100374aa6fb8ed7835b2e4fb59344"
+ },
+ {
+  "path": "results/02_revision_analysis.log",
+  "bytes": 41,
+  "sha256": "cd2ff1488cdd3714a9b41b051f27826a4f97a17bbb8a20b82f6d6603b0d3e9c2"
+ },
+ {
+  "path": "results/04_seasonal_replacement.log",
+  "bytes": 750,
+  "sha256": "d1cb0f2b4df69d879c72b29c83220083370e8e3974e2f469ae4c083a7aa60edf"
+ },
+ {
+  "path": "results/07_remaining_review_analyses.log",
+  "bytes": 350,
+  "sha256": "d2af482d4d1a4cb8d6d323df61d68e9bf56c2f10fb6fb6ea56588683bc0c6073"
+ },
+ {
+  "path": "results/08_professor_replacement_interpretations.log",
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ {
+  "path": "results/09_definition_sensitivity.log",
+  "bytes": 4029,
+  "sha256": "5b6d11b6b5a5a0207c91905633281deeb68eb3ec63ec047ab9139b6be2fa2b16"
+ },
+ {
+  "path": "results/10_adjustment_path.log",
+  "bytes": 2984,
+  "sha256": "c3866d5a4c8a92f501c8556cf9dbed31f99018c25a7c65667098535d407e292c"
+ },
+ {
+  "path": "results/agency_export_vs_processed.csv",
+  "bytes": 31155,
+  "sha256": "45b7ae47dea579ba654229c5677e1db089810e57045cdb2754426510a965bcf6"
+ },
+ {
+  "path": "results/baseline_dlnm.csv",
+  "bytes": 1122,
+  "sha256": "2492d5d8db90a9ff227d6106be79fffbf01f560de378c80b431795b10896b40c"
+ },
+ {
+  "path": "results/baseline_heatwave.csv",
+  "bytes": 496,
+  "sha256": "b519cbab7eaeaae7cc4c8d38d4ab948813be831e61b09afaab81ad1cd1cc80c0"
+ },
+ {
+  "path": "results/baseline_panel.csv",
+  "bytes": 2102643,
+  "sha256": "cc7b769d4dc8f5ca3ecbea6859bc08cf5e8d05ce0c2b50f5e30cc4613c9a4e7e"
+ },
+ {
+  "path": "results/case_ranking.csv",
+  "bytes": 17133,
+  "sha256": "5c43152ac7d6e0342e647b4d568caa35257d4b5916c6247987cf451eb36c2c69"
+ },
+ {
+  "path": "results/concurvity.csv",
+  "bytes": 454,
+  "sha256": "31cad76f511efb6e5e8d71627d35fa8ca786a945a8a6ece34152d93a151fc628"
+ },
+ {
+  "path": "results/correlation.csv",
+  "bytes": 369,
+  "sha256": "ccec0437d6191b0c2a8d5daf7c8aa8103126dd080fcbd31283011be591b59737"
+ },
+ {
+  "path": "results/data_audit.csv",
+  "bytes": 4567,
+  "sha256": "ab4ca2f76f952a7d5dafb3de44c316d6af34a0cec62f2eeb220955b6068f4f01"
+ },
+ {
+  "path": "results/definition_sensitivity.csv",
+  "bytes": 882,
+  "sha256": "0b4a2560ee6e56c3ffa3b07419bb3a83893842f394ea88c46f89f5ab8c21a938"
+ },
+ {
+  "path": "results/definition_sensitivity_heat.csv",
+  "bytes": 2669,
+  "sha256": "fbe953f4cfa6be2ec943a3fcc8e3931b9bb9696e507da4fc08d9b0fdf7260d8f"
+ },
+ {
+  "path": "results/dlnm_sensitivity.csv",
+  "bytes": 55648,
+  "sha256": "8d99ed9c8de0a405c654603d97cd66a2ea5dee80262516d9ae27bf45a5f98f2f"
+ },
+ {
+  "path": "results/era_cumulative_contrast.csv",
+  "bytes": 592,
+  "sha256": "555b5338ad83a9e574a4daee01df6f0c987cae9835945a83d1cec5b4b8386e18"
+ },
+ {
+  "path": "results/heat_adjustment_path.csv",
+  "bytes": 2698,
+  "sha256": "b81ce6145d16dd3ad928ff313822756c8ca2e2b7c2746cce9fa872bb507b9eb3"
+ },
+ {
+  "path": "results/heatwave_events.csv",
+  "bytes": 2160,
+  "sha256": "188b8425c5a2b87eeb6857423e37bc75b0348aa76630ba65a3c5db4c3f79d6be"
+ },
+ {
+  "path": "results/heatwave_sensitivity.csv",
+  "bytes": 28940,
+  "sha256": "0b725cf8a56a7424818170e6a05c21d82b64a434e4906983bcd17d7d505d38a3"
+ },
+ {
+  "path": "results/input_columns.txt",
+  "bytes": 1814,
+  "sha256": "9381f8ee0c2a53411325e63121737f966a71e4c559cbf614216ffe67be67ff7a"
+ },
+ {
+  "path": "results/interaction_tests.csv",
+  "bytes": 294,
+  "sha256": "454190c0b985a73a71175c4405ddcaf59b2d00ac5ccae69c0b0558afdab6fc07"
+ },
+ {
+  "path": "results/main_smooth_tests.csv",
+  "bytes": 479,
+  "sha256": "d7e71b0e6aa3ff4861736c9cff89b1385931f3e4f91c570b27da02594a2bae34"
+ },
+ {
+  "path": "results/missing_case_trace.csv",
+  "bytes": 2046,
+  "sha256": "dc03db29859915686745db6633c33c975a42d8f68d29ad153d56e9a762368854"
+ },
+ {
+  "path": "results/original_annual_reconciliation.csv",
+  "bytes": 413,
+  "sha256": "4bfc189e06ab21d40555d79b36bbd06c0621b66f80c9dcdb0ac69465f671ff9d"
+ },
+ {
+  "path": "results/peak_week_by_year.csv",
+  "bytes": 694,
+  "sha256": "244fe428f787e93c92d196a1fab0e8c2e6dd016e7bb54a51d97e9b3e93e02aa4"
+ },
+ {
+  "path": "results/phase_dlnm.csv",
+  "bytes": 230,
+  "sha256": "ea27f63b74a539524a8a1519c34782a49d9e1e38635c157d41b11b0f669a44e5"
+ },
+ {
+  "path": "results/professor_contrast.csv",
+  "bytes": 597,
+  "sha256": "449e0b0241ccdff30cfa30cfadfae38717139cd7e9a8d170678bf5e08aed7476"
+ },
+ {
+  "path": "results/professor_fits.csv",
+  "bytes": 2869,
+  "sha256": "6fcf5eefef6b744347c188734cc5d250ac357932e8d1f37a597f2e710429bfd6"
+ },
+ {
+  "path": "results/professor_heat.csv",
+  "bytes": 4232,
+  "sha256": "c5d4304a4ef418e988a91ae00ca9c5557c12ab3be7502b9351ceac826669062a"
+ },
+ {
+  "path": "results/professor_replacement_values.csv",
+  "bytes": 769,
+  "sha256": "56f318796e66b7a244f979f9a6ca9c377c0724f3088b41daaeb77ea1b5e49af0"
+ },
+ {
+  "path": "results/professor_results.csv",
+  "bytes": 9203,
+  "sha256": "3f7ce8c75afd623d46332b93537ac4e19edc3e523149ec380455be4bc4222030"
+ },
+ {
+  "path": "results/professor_season.csv",
+  "bytes": 937,
+  "sha256": "d9ef47377d0b9bd9b4f75c65e8c3d9ead7d079e57ae90074016937444e4b914c"
+ },
+ {
+  "path": "results/replacement_contrast.csv",
+  "bytes": 292,
+  "sha256": "6a7d0172995dd79f3e39552298590788b303c4dce9a5f408e33841dab5a74443"
+ },
+ {
+  "path": "results/replacement_fits.csv",
+  "bytes": 1278,
+  "sha256": "8b27a680ddd7b7df6f9acbf9e3161cdcafa0d63b5be44956b8f4681b51c3e676"
+ },
+ {
+  "path": "results/replacement_heat.csv",
+  "bytes": 1956,
+  "sha256": "f70aa63d3fc51f42ae65be01a8de63cc9f9959842bbf7a288ae5352baad262eb"
+ },
+ {
+  "path": "results/replacement_results.csv",
+  "bytes": 4229,
+  "sha256": "972b69728c0ac863994d128bfaabf046703b29752bfbf1bc0a79bc2522a94d37"
+ },
+ {
+  "path": "results/replacement_season.csv",
+  "bytes": 449,
+  "sha256": "8a37e659503f88efcfbdc4cc1c1da68ae20cdfb833f909b8aa6ca374eadeb3ce"
+ },
+ {
+  "path": "results/residual_tests.csv",
+  "bytes": 75,
+  "sha256": "62777e7bf1c6686d5757934eb256fd64d51d38784ddab8ae06ea80ada855b601"
+ },
+ {
+  "path": "results/review_hac_contrast.csv",
+  "bytes": 127,
+  "sha256": "2b38e4818686fa99611bd7e6c182eb6d257cd436931c9344ce64e52dcc9593cd"
+ },
+ {
+  "path": "results/review_lag_sensitivity.csv",
+  "bytes": 669,
+  "sha256": "876b949c21bd6fed9a5cb4b5479d5fb3acc96b46b110ad6878b5a1a6a10f7a2b"
+ },
+ {
+  "path": "results/review_zinb_contrast.csv",
+  "bytes": 244,
+  "sha256": "33905a45ac68f28faa8a2df110f601a49a8d79208cf424e85ea0df89f76956be"
+ },
+ {
+  "path": "results/revision_sessionInfo.txt",
+  "bytes": 1192,
+  "sha256": "a557412542ccf1e5746e5c7179c33db97c0ac5b6daa2bbb39d7ba42099604974"
+ },
+ {
+  "path": "results/seasonal_replacement_values.csv",
+  "bytes": 301,
+  "sha256": "596b62ff0e49ebaa4f7b814d312ef4ef1c05fb95e69291a9c4638c2fde508bce"
+ },
+ {
+  "path": "results/seasonality.csv",
+  "bytes": 1289,
+  "sha256": "9007903c18ea1abd06880cafcea566af270584c7ad0d063f60dbb6098b2d0542"
+ },
+ {
+  "path": "results/sessionInfo.txt",
+  "bytes": 1028,
+  "sha256": "520928beb9f91a1b5dec97bba01950d678ed51f066f1a30eef7c1bf6631dcd1f"
+ },
+ {
+  "path": "results/source_mismatch_avg_temp.csv",
+  "bytes": 40,
+  "sha256": "2cb53fa26da007a328e344f5cd9a9c78218c24aa056cb876417b061c9da3af2f"
+ },
+ {
+  "path": "results/source_mismatch_cases.csv",
+  "bytes": 34,
+  "sha256": "79ee836602596343caf1a3b1f0676dfb21c83d0b6758bfd7af5da0bd64696494"
+ },
+ {
+  "path": "results/source_mismatch_humidity.csv",
+  "bytes": 40,
+  "sha256": "162c24a9dc70d7b09dc64db2c6823a33123fd7f76a143dd7eaea49d27aa52604"
+ },
+ {
+  "path": "results/source_mismatch_pm10.csv",
+  "bytes": 32,
+  "sha256": "2a629ceebe60742c8996117ec528ab58aad67cd05e6d83283d29925dca0ca6fc"
+ },
+ {
+  "path": "results/source_mismatch_precipitation.csv",
+  "bytes": 50,
+  "sha256": "b27a802d6e1cdb13ec8ec1c1c5f77beff7089a361450668a4f79a70746a94dae"
+ },
+ {
+  "path": "results/source_reproduction.csv",
+  "bytes": 237,
+  "sha256": "69465235a0175723f37eece1b277e248d2ea7de7d06bf0be34c398a64b1b4dac"
+ },
+ {
+  "path": "results/source_week_definition.csv",
+  "bytes": 177,
+  "sha256": "ff4c7120fbe13a757796359c650cebd5f54593ba1a53090aee357414842dcee6"
+ },
+ {
+  "path": "results/vif.csv",
+  "bytes": 149,
+  "sha256": "6627506af4353b0a7395398d725ee353173a4bc5e65e67cfc8ca42e9d6cdd149"
+ },
+ {
+  "path": "results/weather_date_week_audit.csv",
+  "bytes": 295535,
+  "sha256": "0f7925a591b1e0d6c58d10d61299c703fc389b51dec9208f25366e1f0ed8117f"
+ },
+ {
+  "path": "results/year_permutation.csv",
+  "bytes": 370,
+  "sha256": "83646fcf1ed3568d5470b86e4450d3da8b2c95eebe49ddcdd01d6c8268c1984a"
+ },
+ {
+  "path": "results/zero_inflation.csv",
+  "bytes": 261,
+  "sha256": "4972888a57e8af41c19f409266a84f11942c5840f6e3eef633f7a39883f32ea0"
+ }
+]

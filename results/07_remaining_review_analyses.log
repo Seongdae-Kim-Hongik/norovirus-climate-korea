@@ -1,0 +1,7 @@
+LAG COMPLETE
+  model     ratio        lo       hi         p      AIC converged
+1    NB 1.0665854 0.9136714 1.245091 0.4142305 6253.888      TRUE
+2  ZINB 0.9252745 0.8390636 1.020343 0.1196103 6141.649      TRUE
+                    model     ratio        lo       hi         p
+1 ZINB HAC Bartlett lag12 0.9252745 0.8410079 1.017984 0.1109054
+COMPLETE

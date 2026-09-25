@@ -1,0 +1,66 @@
+                                    definition total contrast        lo
+Pre                                    primary 27458 1.068634 0.9118157
+Pre1                           regional_counts 26621 1.119685 0.9522209
+Pre2                 precipitation_conditional 27458 1.065332 0.9090568
+Pre3 regional_counts+precipitation_conditional 26621 1.114398 0.9479763
+           hi         p temp_delta_AIC temp_p_approx perm_shift_weeks perm_p
+Pre  1.252423 0.4123071      -4.028937    0.02847552         1.396266 0.7707
+Pre1 1.316600 0.1714105      -1.173099    0.10796098         2.268494 0.6580
+Pre2 1.248472 0.4342542      -3.912343    0.02952294         1.396266 0.7707
+Pre3 1.310035 0.1893267      -1.274200    0.10315078         2.268494 0.6580
+     peak_pre peak_post min_holm_p
+Pre        25        27  0.1622636
+Pre1       25        27  0.1712240
+Pre2       25        27  0.1321751
+Pre3       25        27  0.1375917
+                                          definition threshold      IRR
+Estimate                                     primary      24.0 2.075488
+Estimate1                                    primary      25.0 1.002628
+Estimate2                                    primary      26.0 1.243333
+Estimate3                                    primary      26.4 1.493025
+Estimate4                                    primary      27.0 2.507748
+Estimate5                                    primary      28.0 5.583125
+Estimate6                            regional_counts      24.0 2.074302
+Estimate11                           regional_counts      25.0 1.019338
+Estimate21                           regional_counts      26.0 1.256598
+Estimate31                           regional_counts      26.4 1.489324
+Estimate41                           regional_counts      27.0 2.499480
+Estimate51                           regional_counts      28.0 5.583486
+Estimate7                  precipitation_conditional      24.0 2.124874
+Estimate12                 precipitation_conditional      25.0 1.050863
+Estimate22                 precipitation_conditional      26.0 1.263090
+Estimate32                 precipitation_conditional      26.4 1.545365
+Estimate42                 precipitation_conditional      27.0 2.551773
+Estimate52                 precipitation_conditional      28.0 5.905163
+Estimate8  regional_counts+precipitation_conditional      24.0 2.124171
+Estimate13 regional_counts+precipitation_conditional      25.0 1.068807
+Estimate23 regional_counts+precipitation_conditional      26.0 1.279292
+Estimate33 regional_counts+precipitation_conditional      26.4 1.546685
+Estimate43 regional_counts+precipitation_conditional      27.0 2.561385
+Estimate53 regional_counts+precipitation_conditional      28.0 5.934923
+                  lo        hi          p    p_holm
+Estimate   1.0450841  4.121821 0.03698095 0.1849047
+Estimate1  0.4974364  2.020887 0.99414462 1.0000000
+Estimate2  0.5881168  2.628522 0.56852956 1.0000000
+Estimate3  0.6227258  3.579624 0.36899195 1.0000000
+Estimate4  0.8359910  7.522569 0.10092610 0.4037044
+Estimate5  1.2154945 25.644944 0.02704393 0.1622636
+Estimate6  1.0375063  4.147182 0.03900189 0.1950094
+Estimate11 0.5023046  2.068565 0.95769541 1.0000000
+Estimate21 0.5901194  2.675797 0.55365222 1.0000000
+Estimate31 0.6158981  3.601386 0.37660857 1.0000000
+Estimate41 0.8245794  7.576468 0.10542623 0.4217049
+Estimate51 1.1978074 26.026987 0.02853734 0.1712240
+Estimate7  1.0713469  4.214404 0.03098612 0.1549306
+Estimate12 0.5225055  2.113498 0.88931883 1.0000000
+Estimate22 0.5986492  2.664995 0.53979718 1.0000000
+Estimate32 0.6457375  3.698334 0.32825274 0.9847582
+Estimate42 0.8538448  7.626149 0.09351830 0.3740732
+Estimate52 1.2915140 27.000051 0.02202918 0.1321751
+Estimate8  1.0638894  4.241139 0.03271593 0.1635797
+Estimate13 0.5278615  2.164108 0.85332441 1.0000000
+Estimate23 0.6020122  2.718529 0.52188017 1.0000000
+Estimate33 0.6408566  3.732870 0.33196066 0.9958820
+Estimate43 0.8482860  7.734056 0.09528130 0.3811252
+Estimate53 1.2792671 27.533981 0.02293195 0.1375917
+COMPLETE

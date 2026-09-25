@@ -1,0 +1,51 @@
+             adjustment threshold event_weeks      IRR        lo        hi
+Estimate        minimal      24.0         134 2.486603 1.2510150  4.942543
+Estimate1       minimal      25.0         106 1.190438 0.5884139  2.408410
+Estimate2       minimal      26.0          77 1.622861 0.7646614  3.444240
+Estimate3       minimal      26.4          48 2.462752 1.0234359  5.926261
+Estimate4       minimal      27.0          27 4.226511 1.4064245 12.701281
+Estimate5       minimal      28.0          13 9.015808 1.9664067 41.336719
+Estimate6   plus_period      24.0         134 2.528071 1.2710235  5.028344
+Estimate7   plus_period      25.0         106 1.187054 0.5862934  2.403401
+Estimate8   plus_period      26.0          77 1.626272 0.7658627  3.453310
+Estimate9   plus_period      26.4          48 2.489817 1.0340260  5.995197
+Estimate10  plus_period      27.0          27 4.413076 1.4660414 13.284234
+Estimate11  plus_period      28.0          13 9.653167 2.1001953 44.369034
+Estimate12 plus_climate      24.0         134 2.865707 1.4410373  5.698863
+Estimate13 plus_climate      25.0         106 1.233293 0.6082390  2.500681
+Estimate14 plus_climate      26.0          77 1.593705 0.7491219  3.390495
+Estimate15 plus_climate      26.4          48 2.335411 0.9685505  5.631244
+Estimate16 plus_climate      27.0          27 4.165411 1.3802714 12.570460
+Estimate17 plus_climate      28.0          13 9.080726 1.9746189 41.759749
+Estimate18         full      24.0         134 2.075488 1.0450841  4.121821
+Estimate19         full      25.0         106 1.002628 0.4974364  2.020887
+Estimate20         full      26.0          77 1.243333 0.5881168  2.628522
+Estimate21         full      26.4          48 1.493025 0.6227258  3.579624
+Estimate22         full      27.0          27 2.507748 0.8359910  7.522569
+Estimate23         full      28.0          13 5.583125 1.2154945 25.644944
+                     p converged     p_holm
+Estimate   0.009350243      TRUE 0.04675122
+Estimate1  0.627760951      TRUE 0.62776095
+Estimate2  0.207263452      TRUE 0.41452690
+Estimate3  0.044250853      TRUE 0.13275256
+Estimate4  0.010243178      TRUE 0.04675122
+Estimate5  0.004649490      TRUE 0.02789694
+Estimate6  0.008203468      TRUE 0.04101734
+Estimate7  0.633755421      TRUE 0.63375542
+Estimate8  0.205619115      TRUE 0.41123823
+Estimate9  0.041888062      TRUE 0.12566419
+Estimate10 0.008280286      TRUE 0.04101734
+Estimate11 0.003573658      TRUE 0.02144195
+Estimate12 0.002684852      TRUE 0.01610911
+Estimate13 0.560960600      TRUE 0.56096060
+Estimate14 0.226262038      TRUE 0.45252408
+Estimate15 0.058913299      TRUE 0.17673990
+Estimate16 0.011345055      TRUE 0.04538022
+Estimate17 0.004596884      TRUE 0.02298442
+Estimate18 0.036980948      TRUE 0.18490474
+Estimate19 0.994144620      TRUE 1.00000000
+Estimate20 0.568529563      TRUE 1.00000000
+Estimate21 0.368991948      TRUE 1.00000000
+Estimate22 0.100926104      TRUE 0.40370442
+Estimate23 0.027043926      TRUE 0.16226356
+COMPLETE

@@ -1,0 +1,5 @@
+"scenario","year","week","original","donor_weeks","donor_years","mean","integer_value"
+"seasonal_window_0",2006,25,1695,14,14,18.8571428571429,19
+"seasonal_window_0",2024,27,865,4,4,0,0
+"seasonal_window_1",2006,25,1695,42,14,9.95238095238095,10
+"seasonal_window_1",2024,27,865,12,4,9.08333333333333,9

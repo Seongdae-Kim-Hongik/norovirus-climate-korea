@@ -1,0 +1,13 @@
+"scenario","year","week","original","donor_weeks","donor_years","mean","integer_value"
+"all_years_same_week",2006,25,1695,19,19,17.2105263157895,17
+"all_years_same_week",2024,27,865,19,19,1.52631578947368,2
+"all_years_three_weeks",2006,25,1695,57,19,9.7719298245614,10
+"all_years_three_weeks",2024,27,865,57,19,4.57894736842105,5
+"local_three_including_peak",2006,25,1695,3,1,626,626
+"local_three_including_peak",2024,27,865,3,1,300,300
+"local_two_neighbours",2006,25,1695,2,1,91.5,92
+"local_two_neighbours",2024,27,865,2,1,17.5,18
+"same_month_same_period",2006,25,1695,56,14,14.1607142857143,14
+"same_month_same_period",2024,27,865,16,4,6.0625,6
+"same_month_all_years",2006,25,1695,76,19,13.5263157894737,14
+"same_month_all_years",2024,27,865,76,19,6.23684210526316,6

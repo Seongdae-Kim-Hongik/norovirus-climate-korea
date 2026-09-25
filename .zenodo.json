@@ -1,0 +1,12 @@
+{
+  "title": "Climate associations and outbreak influence in Korean foodborne norovirus surveillance from 2005 to 2024: analysis code and weekly data",
+  "upload_type": "software",
+  "description": "Analysis code (R/Python), weekly national input data and result tables for the manuscript 'Climate associations and outbreak influence in Korean foodborne norovirus surveillance from 2005 to 2024' (Kim S, Chun BC). Version 2.0.0 replaces the v1.x release: national weekly subtotals with week 53 folded into week 52, precipitation with blank days coded as zero, uncapped counts, direct between-period contrasts, multiplicity-adjusted high-temperature thresholds and outbreak-influence analyses.",
+  "creators": [
+    {"name": "Kim, Seongdae", "affiliation": "Hongik University; Korea University Graduate School", "orcid": "0000-0002-1525-0091"}
+  ],
+  "license": "CC-BY-4.0",
+  "version": "2.0.0",
+  "keywords": ["norovirus", "foodborne disease", "climate", "temperature", "time series", "generalized additive model", "distributed lag", "Republic of Korea", "surveillance"],
+  "language": "eng"
+}

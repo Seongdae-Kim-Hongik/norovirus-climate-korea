@@ -1,0 +1,15 @@
+           scenario year week original donor_weeks donor_years      mean
+1 seasonal_window_0 2006   25     1695          14          14 18.857143
+2 seasonal_window_0 2024   27      865           4           4  0.000000
+3 seasonal_window_1 2006   25     1695          42          14  9.952381
+4 seasonal_window_1 2024   27      865          12           4  9.083333
+  integer_value
+1            19
+2             0
+3            10
+4             9
+                           scenario    ratio        lo       hi         p
+observed                   observed 1.068634 0.9118157 1.252423 0.4123071
+seasonal_window_0 seasonal_window_0 1.066013 0.9101941 1.248507 0.4278439
+seasonal_window_1 seasonal_window_1 1.066145 0.9106194 1.248232 0.4259463
+COMPLETE
