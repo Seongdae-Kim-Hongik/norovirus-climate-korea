@@ -33,6 +33,10 @@ Rscript code/figures_scirep.R
 ```
 R 4.6.0 with mgcv 1.9-4, dlnm 2.4-10, pscl 1.5-9, sandwich 3.1-1, readxl, ggplot2, patchwork; Python 3 with pandas, numpy, openpyxl.
 
+## Revision R1 (v2.1.0)
+`revision_R1/` contains the revision-specific scripts, input hashes and execution order for the first
+revision (archived at https://doi.org/10.5281/zenodo.24365589). The v2.0.0 files above are unchanged.
+
 ## Data sources
 Ministry of Food and Drug Safety food-poisoning statistics (national weekly patient counts by pathogen);
 Korea Meteorological Administration daily synoptic observations; national PM10 monitoring. Weeks are

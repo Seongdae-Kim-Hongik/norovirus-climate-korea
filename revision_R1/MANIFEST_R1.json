@@ -1,0 +1,74 @@
+{
+  "description": "Revision R1 (v2.1.0). SHA-256 of revision scripts, frozen inputs used by the revision, and upstream processed files that are not redistributed.",
+  "revision_code": [
+    {
+      "file": "revision_R1/03_재분석/R1/code/11_reviewer_analysis.R",
+      "bytes": 6827,
+      "sha256": "fd78aff8023515c8fefd269611815797b3c41f35f6f73ebc1c34d2f37a7c8bd4"
+    },
+    {
+      "file": "revision_R1/03_재분석/R1/code/12_source_audit.py",
+      "bytes": 2531,
+      "sha256": "8acda57e1a11f8dfaa765c3bb4e5d0da1f840bd7dbe28709959cfa2323e7a645"
+    },
+    {
+      "file": "revision_R1/03_재분석/R1/code/13_figures.R",
+      "bytes": 2754,
+      "sha256": "e99d8b21796cf1f09006035022f8d0c4f51c0fee24184d7b8121cd290d666547"
+    },
+    {
+      "file": "revision_R1/03_재분석/R1/code/20_hac_validation.R",
+      "bytes": 1825,
+      "sha256": "f5e830048913725b9b68cd0febb24ce254c6ebb8cf7aaafef56ab99c74cd61b1"
+    },
+    {
+      "file": "revision_R1/03_재분석/R1/code/25_annual_reconciliation.R",
+      "bytes": 2291,
+      "sha256": "41647343b0b0bef109290beb71f8676419aabae958f9fd050e7fec5a43e34cd3"
+    }
+  ],
+  "frozen_inputs_in_v2.0.0": [
+    {
+      "file": "data/NORO_GAM_v21_Raw_260520_2356.xlsx",
+      "bytes": 771235,
+      "sha256": "fa0da82af6e28b16505e2ea276a710f90d5acf6ed9c0bd03a83d56b666d54a3d",
+      "identical_to_repository_copy": true
+    },
+    {
+      "file": "data/식중독_원본현황.xlsx",
+      "bytes": 885712,
+      "sha256": "1696ceb3b195333b49ebd50a753b81fef0059104a53718986bf52ca28542192c",
+      "identical_to_repository_copy": true
+    },
+    {
+      "file": "data/final_input_panel.csv",
+      "bytes": 69164,
+      "sha256": "721281dac3b3d5b5b42036a69d151a7bcbe06b138feeed02b30273378e4c2722",
+      "identical_to_repository_copy": true
+    },
+    {
+      "file": "data/final_input_provenance.json",
+      "bytes": 1743,
+      "sha256": "fccd8a3f4473162cb7714891565fe7a910f267241c0a38782bef9a584b5ad51d",
+      "identical_to_repository_copy": true
+    }
+  ],
+  "upstream_processed_files_not_distributed": [
+    {
+      "file": "식중독최종.csv",
+      "bytes": 364852245,
+      "sha256": "81e9af0b50dd5571fa09b4ad271a285f4fd1caeded6395ff97dd0e52d471b5e3"
+    },
+    {
+      "file": "기상데이터_전처리.csv",
+      "bytes": 234205481,
+      "sha256": "ac8a067dcb72fc102c1306f0a80f405e2bbb471141e6646153fffe282094b656"
+    },
+    {
+      "file": "황사_전처리.csv",
+      "bytes": 6897519,
+      "sha256": "cdd5b0f91465403bcc15928f12defe235d51b815af6a43242b3417ce2aa043ff"
+    }
+  ],
+  "submitted_version_code_identical_to_v2.0.0": true
+}

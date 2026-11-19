@@ -1,0 +1,13 @@
+suppressPackageStartupMessages({library(ggplot2);library(patchwork)})
+a<-commandArgs(FALSE);root<-normalizePath(file.path(dirname(sub('^--file=','',a[grepl('^--file=',a)])),'..'));pkg<-normalizePath(file.path(root,'../..'));out<-file.path(pkg,'06_그림과보충')
+d<-read.csv(file.path(root,'../제출버전_재현/results/baseline_panel.csv'));d$cases<-d$raw_cases;d$t<-d$year+(d$week-1)/52
+th<-theme_classic(base_size=11)+theme(plot.tag=element_text(face='bold',size=26.4),axis.title.y=element_text(size=10),legend.position='bottom')
+p<-list();vars<-c('cases','avg_temp','humidity','precipitation','pm10');labs<-c('Reported patients','Temperature (°C)','Relative humidity (%)','Precipitation (mm/day)','PM10 (µg/m³)')
+for(i in seq_along(vars)){p[[i]]<-ggplot(d,aes(x=t,y=.data[[vars[i]]]))+geom_line(linewidth=.3,color='#21566d')+geom_vline(xintercept=2020+8/52,linetype=2,color='gray40')+labs(x=if(i==5)'Year'else NULL,y=labs[i],tag=LETTERS[i])+th;if(i==1)p[[i]]<-p[[i]]+annotate('text',x=c(2007,2022.7),y=c(1695,1050),label=c('2006 W25','2024 W27'),size=3)}
+f1<-wrap_plots(p,ncol=1);ggsave(file.path(out,'SciRep_Figure_1.tiff'),f1,width=7,height=9,dpi=600,compression='lzw');ggsave(file.path(out,'SciRep_Figure_1.png'),f1,width=7,height=9,dpi=200)
+z<-d;for(ix in which(d$year==2006&d$week==25|d$year==2024&d$week==27))z$cases[ix]<-floor(mean(d$cases[d$period==d$period[ix]&d$year!=d$year[ix]&d$week==d$week[ix]])+.5)
+o<-aggregate(cases~period+week,d,mean);o$scenario<-'Observed';h<-aggregate(cases~period+week,z,mean);h$scenario<-'Hypothetical replacement';s<-rbind(o,h)
+pp<-lapply(c('Pre','Post'),function(per)ggplot(s[s$period==per,],aes(week,cases,color=scenario,linetype=scenario))+geom_line(linewidth=.55)+scale_color_manual(values=c('#bd573e','#21566d'))+labs(x='Week of year',y='Mean reported patients',tag=if(per=='Pre')'A'else'B')+th+theme(legend.position='bottom'))
+c<-read.csv(file.path(root,'results/direct_contrasts.csv'));c<-c[c$scenario%in%c('submitted_specification','omit_two_peak_weeks')&c$covariance%in%c('model','HAC12','HAC26'),];c$label<-paste(ifelse(c$scenario=='submitted_specification','Observed','Omit both peaks'),c$covariance,sep=' · ')
+pc<-ggplot(c,aes(ratio,reorder(label,seq_along(label))))+geom_vline(xintercept=1,linetype=2)+geom_errorbar(aes(xmin=lo,xmax=hi),width=.15,orientation='y')+geom_point(size=2)+labs(x='Later/earlier ratio of cumulative rate ratios',y=NULL,tag='C')+th
+top<-wrap_plots(pp[[1]],pp[[2]],nrow=1,guides='collect') & theme(legend.position='bottom',legend.title=element_blank());f2<-wrap_plots(top,pc,ncol=1,heights=c(1.1,1));ggsave(file.path(out,'SciRep_Figure_2.tiff'),f2,width=8,height=7,dpi=600,compression='lzw');ggsave(file.path(out,'SciRep_Figure_2.png'),f2,width=8,height=7,dpi=200)
