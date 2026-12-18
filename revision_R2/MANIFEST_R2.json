@@ -1,0 +1,98 @@
+{
+  "description": "Second revision (v2.2.0). Code only. SHA-256 of revision files, of the v2.0.0 inputs they read and of the processed station file that is not redistributed.",
+  "revision_code": [
+    {
+      "file": "revision_R2/README.md",
+      "bytes": 3351,
+      "sha256": "96cee8fc04fefabff35f8d44bf9e60ba4e204ddc224af419038073ef44b48c40"
+    },
+    {
+      "file": "revision_R2/code/01_baseline.R",
+      "bytes": 3871,
+      "sha256": "21de44c18091f2f36ab771f250702acdb1e14d44b4f999b674196bd28ad31fed"
+    },
+    {
+      "file": "revision_R2/code/01_check_counts.py",
+      "bytes": 1800,
+      "sha256": "8a1695f69cdf6806801a3ce9fb9b0226a9888e0214dcf4b14355c3e27b6429e3"
+    },
+    {
+      "file": "revision_R2/code/02_panel_check.py",
+      "bytes": 1053,
+      "sha256": "aae6df66296918a8030bc97e531fdb8d5a0a7e1b39f742c4a54f6f9a1ae736f9"
+    },
+    {
+      "file": "revision_R2/code/11_reviewer_analysis.R",
+      "bytes": 6827,
+      "sha256": "fd78aff8023515c8fefd269611815797b3c41f35f6f73ebc1c34d2f37a7c8bd4"
+    },
+    {
+      "file": "revision_R2/code/figure.R",
+      "bytes": 1263,
+      "sha256": "565ab55970b8fc25ba02bdcec3dcb1c4b92deede1ed9d6797ff1c9c4bde02626"
+    },
+    {
+      "file": "revision_R2/code/occurrence.R",
+      "bytes": 2080,
+      "sha256": "db5e5658086f55b2ccc049588276bd94692b7721f58ff05f608fdeaffbd9184e"
+    },
+    {
+      "file": "revision_R2/code/paired.R",
+      "bytes": 2037,
+      "sha256": "d91f90e516f717dce18237886e12475c92dfae9331d24708a8fd7ae332ce4612"
+    },
+    {
+      "file": "revision_R2/code/r2.R",
+      "bytes": 8622,
+      "sha256": "2dc1257b46d44ca49565c11a93cd208fbfb741c84311e22eb6abc53a141d5032"
+    },
+    {
+      "file": "revision_R2/code/rain.py",
+      "bytes": 1725,
+      "sha256": "b9a13bc17ec172558c8b81fbf238e4404936e3be0c695357ea802272aefef0e2"
+    },
+    {
+      "file": "revision_R2/environment/sessionInfo_R2.txt",
+      "bytes": 763,
+      "sha256": "a36132f2f8c72d2e2e9a365218c3d55319f58277aeae5e401b1ba91f1efc0a4e"
+    },
+    {
+      "file": "revision_R2/inputs.json",
+      "bytes": 406,
+      "sha256": "5f9a668f20bf8185800f049924067002b0f48caf4eb5fb016d81f05f5b74463c"
+    },
+    {
+      "file": "revision_R2/run.py",
+      "bytes": 1345,
+      "sha256": "ceb980447faf4c5f80b6a17c308246b90ac738bd2693170dbacdeaaffd955243"
+    }
+  ],
+  "frozen_inputs_in_v2.0.0": [
+    {
+      "file": "data/NORO_GAM_v21_Raw_260520_2356.xlsx",
+      "sha256": "fa0da82af6e28b16505e2ea276a710f90d5acf6ed9c0bd03a83d56b666d54a3d",
+      "identical_to_repository_copy": true
+    },
+    {
+      "file": "data/식중독_원본현황.xlsx",
+      "sha256": "1696ceb3b195333b49ebd50a753b81fef0059104a53718986bf52ca28542192c",
+      "identical_to_repository_copy": true
+    },
+    {
+      "file": "data/final_input_panel.csv",
+      "sha256": "721281dac3b3d5b5b42036a69d151a7bcbe06b138feeed02b30273378e4c2722",
+      "identical_to_repository_copy": true
+    },
+    {
+      "file": "data/final_input_provenance.json",
+      "sha256": "fccd8a3f4473162cb7714891565fe7a910f267241c0a38782bef9a584b5ad51d",
+      "identical_to_repository_copy": true
+    }
+  ],
+  "not_redistributed": [
+    {
+      "file": "processed KMA daily station file (NORO_KMA_DAILY)",
+      "sha256": "ac8a067dcb72fc102c1306f0a80f405e2bbb471141e6646153fffe282094b656"
+    }
+  ]
+}
